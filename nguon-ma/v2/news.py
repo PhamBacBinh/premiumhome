@@ -5,6 +5,56 @@ import html
 E = html.escape
 
 POSTS = [
+dict(no=8, slug='nghi-dinh-395-2026-chuan-cham-soc-nguoi-cao-tuoi-tre-nho', date='2026-12-03', date_vi='03/12/2026',
+     tag='Chăm sóc người cao tuổi',
+     title='Từ 7/12, có chuẩn mới về chăm sóc người cao tuổi, trẻ nhỏ: chị em làm nghề chăm sóc nên biết gì?',
+     sapo='Nghị định 395/2026/NĐ-CP đặt định mức rõ ràng: một nhân viên chăm sóc phụ trách bao nhiêu cụ, bao nhiêu bé tại cơ sở trợ giúp xã hội. Elite Helpers tóm tắt những con số chính và cách chị em dùng chúng làm mốc tham khảo khi nhận việc chăm sóc tại gia đình.',
+     src_short='VnExpress, VTV, Sức khỏe & Đời sống',
+     body='''
+<h2>Nghị định 395/2026: chăm sóc có định mức rõ ràng</h2>
+<p>Theo VTV (25/10/2026), Chính phủ ban hành Nghị định 395/2026/NĐ-CP ngày 23/10/2026 về hoạt động và quản lý cơ sở trợ giúp xã hội, <strong>có hiệu lực từ 7/12/2026</strong>. Văn bản áp dụng cho 10 loại hình cơ sở, trong đó có cơ sở chăm sóc người cao tuổi, trẻ em có hoàn cảnh đặc biệt, người khuyết tật, cơ sở chăm sóc dài hạn và ban ngày.</p>
+<p>VnExpress (1/12/2026) điểm lại đây là một trong những chính sách nổi bật của tháng 12. Cơ sở đã được cấp phép có <strong>2 năm</strong> để đáp ứng các yêu cầu mới.</p>
+
+<h2>Một nhân viên chăm sóc phụ trách bao nhiêu người?</h2>
+<p>Các định mức chính tại cơ sở trợ giúp xã hội, theo VnExpress (1/12/2026):</p>
+<table>
+<tr><th>Nhóm được chăm sóc</th><th>Tối đa cho 1 nhân viên</th></tr>
+<tr><td>Người cao tuổi còn tự phục vụ được</td><td><strong>10 người</strong></td></tr>
+<tr><td>Người cao tuổi không tự phục vụ được</td><td><strong>4 người</strong></td></tr>
+<tr><td>Người cao tuổi không tự phục vụ, tại cơ sở chăm sóc dài hạn</td><td><strong>6 người</strong></td></tr>
+<tr><td>Trẻ dưới 18 tháng tuổi</td><td><strong>1 trẻ</strong></td></tr>
+<tr><td>Trẻ từ 18 tháng đến dưới 6 tuổi</td><td><strong>6 trẻ</strong></td></tr>
+<tr><td>Trẻ từ 6 đến dưới 16 tuổi</td><td><strong>10 trẻ</strong></td></tr>
+</table>
+<p>Ngoài ra, phòng ở bình quân tối thiểu <strong>6 m²/người</strong>, riêng người cần chăm sóc 24/24 giờ là <strong>8 m²/người</strong>. Nghị định cũng yêu cầu nhân viên có sức khỏe, có kỹ năng trợ giúp và đạo đức tốt.</p>
+
+<h2>Vì sao chị em làm việc tại gia đình nên quan tâm?</h2>
+<p>Định mức này áp dụng cho cơ sở trợ giúp xã hội, không áp dụng trực tiếp cho công việc tại nhà riêng. Tuy vậy, đây là mốc tham khảo rất hữu ích:</p>
+<ul>
+<li><strong>Chăm trẻ sơ sinh là công việc cần một kèm một.</strong> Ngay cả tại cơ sở chuyên nghiệp, trẻ dưới 18 tháng cũng có 1 nhân viên riêng.</li>
+<li><strong>Chăm cụ nằm một chỗ là công việc nặng.</strong> Chị em nên trao đổi rõ phạm vi việc nhà đi kèm để giữ chất lượng chăm sóc cụ.</li>
+<li><strong>Kỹ năng được coi trọng.</strong> Hỗ trợ di chuyển an toàn, vệ sinh cá nhân cho người cao tuổi, sơ cứu cơ bản là những kỹ năng giúp chị em được tin tưởng và có mức lương tốt hơn.</li>
+</ul>
+<p>Nhu cầu chăm sóc người cao tuổi cũng đang tăng. Sức khỏe &amp; Đời sống (1/12/2026) cho biết mức sinh năm 2023 là 1,91 con mỗi phụ nữ, thấp hơn mức sinh thay thế, trong khi Hà Nội đang thí điểm mô hình dưỡng lão ban ngày tại 6 xã, phường.</p>
+
+<h2>Gợi ý khi thỏa thuận công việc chăm sóc tại gia đình</h2>
+<ol>
+<li><strong>Hỏi rõ tình trạng người được chăm:</strong> cụ còn tự đi lại, ăn uống được hay cần hỗ trợ hoàn toàn; bé bao nhiêu tháng tuổi.</li>
+<li><strong>Thống nhất số người phụ trách:</strong> chăm 1 cụ hay 2 cụ, có thêm trẻ nhỏ không; nếu nhiều việc, đề xuất chia ca hoặc thêm người hỗ trợ.</li>
+<li><strong>Ghi rõ việc nhà đi kèm:</strong> nấu ăn cho cả nhà hay chỉ cho người được chăm, dọn dẹp phạm vi nào.</li>
+<li><strong>Thỏa thuận giờ nghỉ, ngày nghỉ:</strong> đặc biệt khi chăm sóc 24/24, cần có giờ nghỉ trong ngày và người thay ca.</li>
+<li><strong>Hỏi về chỗ ở:</strong> nếu ở lại, phòng nghỉ riêng, gọn gàng giúp chị em hồi sức tốt để chăm sóc chu đáo.</li>
+</ol>
+
+<div class="note"><strong>Ở Elite Helpers:</strong> chị em không phải trả bất kỳ khoản phí nào, được ký hợp đồng bằng văn bản ghi rõ người được chăm sóc, phạm vi công việc, lương, giờ nghỉ và ngày nghỉ; được gặp gia đình trước khi nhận việc để cùng thống nhất. Elite Helpers ưu tiên giới thiệu vị trí chăm sóc người cao tuổi, bảo mẫu phù hợp với kinh nghiệm và sức khỏe của chị em tại Hà Nội. Xem các vị trí đang tuyển tại <a href="/tuyen-dung">trang Tuyển dụng</a>.</div>
+''',
+     sources=[('Chính sách nổi bật có hiệu lực từ tháng 12 – VnExpress, 1/12/2026', 'https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-12-5150394.html'),
+              ('Từ 7/12, áp dụng quy định mới về cơ sở trợ giúp xã hội – VTV, 25/10/2026', 'https://vtv.vn/tu-7-12-ap-dung-quy-dinh-moi-ve-co-so-tro-giup-xa-hoi-100261025160448683.htm'),
+              ('Chuyên gia cảnh báo sớm hội chứng 4-2-1 khiến 1 người trẻ nuôi 6 người cao tuổi – Sức khỏe & Đời sống, 1/12/2026', 'https://suckhoedoisong.vn/chuyen-gia-canh-bao-som-hoi-chung-4-2-1-khien-1-nguoi-tre-nuoi-6-nguoi-cao-tuoi-169261201140420327.htm'),
+              ('Nghị định 395/2026/NĐ-CP về hoạt động và quản lý cơ sở trợ giúp xã hội – Thư viện Pháp luật', 'https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-dinh-395-2026-ND-CP-quy-dinh-ve-hoat-dong-va-quan-ly-co-so-tro-giup-xa-hoi-730462.aspx')],
+     cover=dict(big='Từ 7/12', label='chuẩn mới: 1 nhân viên chăm tối đa 4 cụ không tự phục vụ, trẻ dưới 18 tháng chăm một kèm một', note='Nghị định 395/2026/NĐ-CP · VnExpress 1/12/2026', tone='green'),
+     prompt='KÊNH: WEBSITE – BẢN TIN. Photorealistic 16:9 photo: a gentle Vietnamese woman in her early 40s with her hair in a neat braid, wearing a sage-green scrub-style top and soft grey cardigan, kneeling beside an elderly Vietnamese grandfather with white hair in a wheelchair on the sunny balcony of a Hanoi apartment, helping him put on a warm plaid blanket while he smiles and holds a cup of ginger tea; potted orchids and a small bamboo plant on the balcony, gauzy curtains, soft winter morning light, caring respectful mood, cream, deep green and soft gold tones, no readable text, no logo.'),
+
 dict(no=7, slug='ngoai-40-tuoi-tim-viec-giup-viec-gia-dinh', date='2026-11-26', date_vi='26/11/2026',
      tag='Thị trường việc làm',
      title='Ngoài 40 tuổi tìm việc: kinh nghiệm chăm nhà là lợi thế với nghề giúp việc gia đình',

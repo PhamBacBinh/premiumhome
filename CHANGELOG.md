@@ -7,7 +7,8 @@ Mã phiên bản web (`v=…`) nằm trong đường dẫn `app.css?v=…` / `ap
 
 | Phiên bản web | Cần Apps Script | Ghi chú |
 |---|---|---|
-| 20261127c (mới nhất) | **bản 19** | Bảng giá lên đầu trang chủ |
+| 20261203a (mới nhất) | **bản 19** | Bản tin: Nghị định 395/2026 chuẩn chăm sóc người cao tuổi, trẻ nhỏ |
+| 20261127c | **bản 19** | Bảng giá lên đầu trang chủ |
 | 20261127b | **bản 19** | Bỏ -15%, thanh toán 1 lần ngày thứ 3, bảo hành mới |
 | 20261127a | **bản 19** | Phí dịch vụ cố định theo vị trí (không cần đổi Apps Script) |
 | 20261114a | **bản 19** | Bảng giá dịch vụ; lương bảo mẫu theo giờ (không cần đổi Apps Script) |
