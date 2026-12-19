@@ -22,3 +22,6 @@ font `@fontsource/be-vietnam-pro` trong `../../tools/node_modules` (đường d�
 ## Thêm / sửa / đóng tin tuyển dụng
 Sửa trực tiếp tại giupviecelite.vn/quan-tri → **Tin tuyển dụng** (Apps Script bản 18, tab TinTuyenDung). Không cần build lại web.
 `SEED` trong `jobs.py` chỉ là bản dự phòng in sẵn trong HTML; khi đổi nhiều tin, cập nhật SEED cho khớp rồi build để bản dự phòng không cũ.
+
+## Mục Cẩm nang an toàn trên /tin-tuc (thêm tay 19/12/2026)
+Trang /tin-tuc có thêm section#cam-nang (10 bài cẩm nang an toàn, trang bài nằm ở site-media/<ngày>/, phục vụ tại /media/<ngày>/). Mục này được chèn thẳng vào dist/tin-tuc/index.html trong site.zip, chưa có trong build.py. Khi build lại web: chèn nội dung tệp cam_nang_an_toan.html (cùng thư mục) ngay sau section#ban-tin của trang tin-tuc, và giữ 10 URL /media/... trong sitemap.xml.
