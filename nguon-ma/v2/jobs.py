@@ -22,41 +22,10 @@ from datetime import date
 E = html.escape
 
 SEED = [
-dict(ma='EH-GV-2610', trangThai='Đang tuyển', nhan='Mới', thuTu='', ngayDang='2026-10-26', hanTin='2026-11-30',
-     tenViTri='Giúp việc gia đình làm ở lại tại Tây Hồ', viTri='Giúp việc gia đình', hinhThuc='Ở lại cùng gia đình',
-     luongTu='15', luongDen='20', luongGhiChu='Theo kinh nghiệm', ngayNghi='', thang13='',
-     diaDiem='Tây Hồ, Hà Nội', tinh='Hà Nội', thoiGianCan='', thoiGianLam='Ở lại cùng gia đình, làm việc lâu dài',
-     moTa='Gia đình 4 người lớn và 1 bé 2 tuổi. Nhà 3 tầng, khoảng 100 m²/tầng, có sân vườn.\n- Dọn dẹp nhà cửa\n- Giặt giũ quần áo\n- Chăm sóc sân vườn\n- Cho thú cưng ăn',
-     yeuCau='- Có kinh nghiệm giúp việc bài bản\n- Sạch sẽ, gọn gàng, ngăn nắp\n- Quen dùng máy móc gia đình\n- Ưu tiên người đã được đào tạo và làm Housekeeping tại khách sạn',
-     quyenLoi=''),
-dict(ma='EH-BM-2610', trangThai='Đang tuyển', nhan='', thuTu='', ngayDang='2026-10-26', hanTin='2026-11-30',
-     tenViTri='Bảo mẫu chăm bé toàn thời gian tại KĐT Gamuda, Hoàng Mai', viTri='Bảo mẫu, chăm bé', hinhThuc='Ở lại cùng gia đình',
-     luongTu='', luongDen='', luongGhiChu='75.000–90.000đ/giờ · ca 12 giờ/ngày (theo thoả thuận)', ngayNghi='Được gộp để về quê, trao đổi cụ thể khi gặp gia đình', thang13='Có',
-     diaDiem='KĐT Gamuda Gardens, Hoàng Mai, Hà Nội', tinh='Hà Nội', thoiGianCan='', thoiGianLam='Ở lại cùng gia đình, chăm bé toàn thời gian',
-     moTa='- Chăm bé ăn uống, giấc ngủ, tắm rửa, vệ sinh cá nhân\n- Chuẩn bị bữa ăn, đồ dùng riêng; giặt, gấp quần áo của bé\n- Chơi cùng bé, đọc sách, rèn nề nếp sinh hoạt theo lứa tuổi\n- Theo dõi sức khỏe, thói quen của bé và trao đổi với bố mẹ mỗi ngày',
-     yeuCau='- Đã có kinh nghiệm chăm trẻ toàn thời gian, vững nghề\n- Sức khỏe tốt, sạch sẽ, kiên nhẫn, yêu trẻ\n- Trung thực, sẵn sàng gắn bó lâu dài',
-     quyenLoi='- Bao ăn ở\n- Môi trường văn minh, an toàn'),
-dict(ma='EH-BM-2510', trangThai='Đang tuyển', nhan='Tuyển gấp', thuTu='', ngayDang='2026-10-25', hanTin='2026-11-30',
-     tenViTri='Bảo mẫu chăm bé sơ sinh tại Vinhomes Ocean Park 2', viTri='Bảo mẫu, chăm bé', hinhThuc='Ở lại cùng gia đình',
-     luongTu='', luongDen='', luongGhiChu='75.000–90.000đ/giờ · ca 12 giờ/ngày (theo thoả thuận)', ngayNghi='Được gộp để về quê, trao đổi cụ thể khi phỏng vấn', thang13='Có',
-     diaDiem='Vinhomes Ocean Park 2, Văn Giang, Hưng Yên (gần Gia Lâm, Hà Nội)', tinh='Hưng Yên', thoiGianCan='', thoiGianLam='Ở lại cùng gia đình',
-     moTa='Gia đình 2 vợ chồng và 1 bé. Bố mẹ làm việc tại nhà nên luôn có người hỗ trợ; nhà có máy móc hỗ trợ dọn dẹp và người dọn theo giờ hằng tuần.\n- Chăm bé sơ sinh 1 tháng tuổi theo phương pháp EASY\n- Rèn nếp sinh hoạt, chuẩn bị ăn dặm khi bé lớn hơn\n- Nấu 2 bữa trưa, tối cho gia đình',
-     yeuCau='- Có kinh nghiệm chăm trẻ sơ sinh, thành thạo phương pháp EASY\n- Nấu ăn ngon\n- Yêu trẻ, quý động vật (nhà có 2 bé mèo)',
-     quyenLoi=''),
-]
-
-# Trang cũ của từng tin (đã chia sẻ link) → chuyển sang trang chi tiết mới
-OLD_SLUGS = {'tuyen-bao-mau-cham-be-so-sinh-ocean-park-2': 'EH-BM-2510',
-             'tuyen-bao-mau-cham-be-toan-thoi-gian-gamuda-hoang-mai': 'EH-BM-2610'}
-
-# Vị trí tuyển thường xuyên (không gắn gia đình cụ thể)
-REGULAR = [
-    ('Giúp việc gia đình', 'Giúp việc gia đình', 'Ở lại hoặc theo giờ: dọn dẹp, giặt là, đi chợ, nấu ăn.', '10–25 triệu đồng/tháng'),
-    ('Bảo mẫu, chăm bé', 'Bảo mẫu, chăm bé', 'Chăm trẻ sơ sinh, trẻ nhỏ; ưu tiên người đã có con, có kinh nghiệm.', '75.000–90.000đ/giờ, ca 12 giờ/ngày'),
-    ('Chăm sóc người già', 'Chăm sóc người già', 'Hỗ trợ sinh hoạt, ăn uống, nhắc thuốc, đưa đi khám cho ông bà.', '10–25 triệu đồng/tháng'),
-    ('Quản gia', 'Quản gia', 'Điều phối việc nhà ở biệt thự, dinh thự; ưu tiên biết tiếng Anh.', '18–40 triệu đồng/tháng'),
-    ('Đầu bếp gia đình', 'Đầu bếp gia đình', 'Nấu món Việt, Á, Âu; lên thực đơn, nấu tiệc tại nhà.', '15–35 triệu đồng/tháng'),
-    ('Hỗ trợ ngắn hạn, dịp Tết', '', 'Làm theo đợt từ vài ngày đến vài tuần, dịp Tết thu nhập cao.', 'Báo theo từng đợt'),
+dict(**{"ma": "EH-BM-2812", "trangThai": "Đang tuyển", "nhan": "Tuyển gấp", "thuTu": "1", "tenViTri": "Bảo mẫu chăm bé sơ sinh 2 tuần tuổi, ở lại tại Minh Khai, Hai Bà Trưng", "viTri": "Bảo mẫu, chăm bé", "hinhThuc": "Ở lại cùng gia đình", "luongTu": "", "luongDen": "", "luongGhiChu": "75.000–90.000đ/giờ · ca 12 giờ/ngày, tùy kinh nghiệm", "ngayNghi": "", "thang13": "", "diaDiem": "Minh Khai, Hai Bà Trưng, Hà Nội", "tinh": "Hà Nội", "thoiGianCan": "Đi làm ngay", "thoiGianLam": "Ở lại cùng gia đình", "moTa": "Gia đình 3 người và bé 2 tuần tuổi.\n- Chăm bé sơ sinh: ăn, ngủ, tắm, vệ sinh\n- Theo dõi sức khỏe, giấc ngủ của bé và trao đổi với bố mẹ mỗi ngày", "yeuCau": "- Có kinh nghiệm chăm trẻ sơ sinh\n- Sức khỏe tốt, sạch sẽ, kiên nhẫn, yêu trẻ\n- Trung thực", "quyenLoi": "", "ngayDang": "2026-12-28", "hanTin": "2027-01-31"}),
+dict(**{"ma": "EH-CNG-2812", "trangThai": "Đang tuyển", "nhan": "Mới", "thuTu": "2", "tenViTri": "Chăm sóc người cao tuổi, ở lại, trông đêm tại Đống Đa", "viTri": "Chăm sóc người già", "hinhThuc": "Ở lại cùng gia đình", "luongTu": "10", "luongDen": "25", "luongGhiChu": "Tùy kinh nghiệm", "ngayNghi": "", "thang13": "", "diaDiem": "Đống Đa, Hà Nội", "tinh": "Hà Nội", "thoiGianCan": "Đầu tháng 1/2027", "thoiGianLam": "Ở lại cùng gia đình, có trông đêm", "moTa": "Nhà phố tại Đống Đa.\n- Nhắc uống thuốc đúng giờ\n- Đi dạo nhẹ, trò chuyện cùng ông/bà\n- Trông đêm", "yeuCau": "- Có kinh nghiệm chăm sóc người cao tuổi\n- Kiên nhẫn, chu đáo, sức khỏe tốt\n- Trung thực", "quyenLoi": "", "ngayDang": "2026-12-28", "hanTin": "2027-01-31"}),
+dict(**{"ma": "EH-GV-2812", "trangThai": "Đang tuyển", "nhan": "Mới", "thuTu": "3", "tenViTri": "Giúp việc kiêm chăm bé 11 tháng, ở lại tại biệt thự Hà Đông", "viTri": "Giúp việc gia đình", "hinhThuc": "Ở lại cùng gia đình", "luongTu": "10", "luongDen": "25", "luongGhiChu": "Tùy kinh nghiệm", "ngayNghi": "", "thang13": "", "diaDiem": "Hà Đông, Hà Nội", "tinh": "Hà Nội", "thoiGianCan": "Đầu tháng 1/2027", "thoiGianLam": "Ở lại cùng gia đình", "moTa": "Biệt thự tại Hà Đông, gia đình có bé 11 tháng.\n- Dọn dẹp nhà cửa, giặt giũ\n- Phụ chăm bé 11 tháng", "yeuCau": "- Có kinh nghiệm giúp việc và chăm trẻ nhỏ\n- Sạch sẽ, gọn gàng, yêu trẻ\n- Trung thực", "quyenLoi": "", "ngayDang": "2026-12-28", "hanTin": "2027-01-31"}),
+dict(**{"ma": "EH-CNG-2812T", "trangThai": "Đang tuyển", "nhan": "Tuyển gấp", "thuTu": "4", "tenViTri": "Chăm cụ ông đi lại khó, ở lại ngắn hạn Tết tại Times City", "viTri": "Chăm sóc người già", "hinhThuc": "Ở lại cùng gia đình", "luongTu": "", "luongDen": "", "luongGhiChu": "Ca Tết báo lương riêng", "ngayNghi": "", "thang13": "", "diaDiem": "Times City, Hai Bà Trưng, Hà Nội", "tinh": "Hà Nội", "thoiGianCan": "27 Tết đến mùng 5 Tết", "thoiGianLam": "Ở lại cùng gia đình trong dịp Tết", "moTa": "Chăm cụ ông 83 tuổi đi lại khó, cụ bà khỏe ở cùng.\n- Dìu đi lại, hỗ trợ tắm rửa, thay bỉm\n- Theo dõi sức khỏe, ăn uống của cụ", "yeuCau": "- Có kinh nghiệm chăm người già đi lại khó\n- Sức khỏe tốt, kiên nhẫn, chu đáo\n- Làm được trọn dịp Tết", "quyenLoi": "", "ngayDang": "2026-12-28", "hanTin": "2027-01-31"}),
 ]
 FORM_POS = ['Giúp việc gia đình', 'Bảo mẫu, chăm bé', 'Chăm sóc người già', 'Quản gia', 'Đầu bếp gia đình']
 
